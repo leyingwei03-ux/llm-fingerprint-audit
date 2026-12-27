@@ -40,7 +40,7 @@ Target Endpoint (OpenAI-compatible /v1/chat/completions or native Anthropic /v1/
 Requires **Python 3.9+** and **zero third-party packages**.
 
 ```bash
-git clone https://github.com/<your-username>/llm-fingerprint-audit.git
+git clone https://github.com/leyingwei03-ux/llm-fingerprint-audit.git
 cd llm-fingerprint-audit
 
 # Option A: run directly without installing

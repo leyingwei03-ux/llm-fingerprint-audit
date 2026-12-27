@@ -28,6 +28,7 @@ dependencies = []
 
 [project.urls]
 Homepage = "https://token-world.org/blog/llm-fingerprint-audit"
+Repository = "https://github.com/leyingwei03-ux/llm-fingerprint-audit"
 Documentation = "https://token-world.org/blog/llm-fingerprint-audit"
 
 [project.scripts]
